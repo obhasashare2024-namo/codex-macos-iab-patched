@@ -298,3 +298,10 @@ xattr -cr /Volumes/disk1/Apps/Codex.app
 - `Codex-Official-Patched-26.1016.62342-macOS.tar.zst` (1.10 GiB)
 - `Codex-Community-Patched-26.623.141536-macOS.tar.zst` (680 MiB)
 - `SHA256SUMS.txt`
+
+---
+
+## Contributors & Acknowledgments
+
+- **[obhasashare2024-namo](https://github.com/obhasashare2024-namo)** — Project Lead & Maintainer
+- **Google Gemini & Anthropic Claude** — AI Engineering Collaborators (`Co-authored-by: Gemini`, `Co-authored-by: Claude`)
